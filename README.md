@@ -17,3 +17,4 @@ Topics Covered:
 - Git Push and Pull
 - SSH Authentication
 - Remote Management
+- Updated from GitHub website.
