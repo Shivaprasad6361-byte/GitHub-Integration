@@ -18,3 +18,4 @@ Topics Covered:
 - SSH Authentication
 - Remote Management
 - Updated from GitHub website.
+- Renaming Remote from origin to upstream
